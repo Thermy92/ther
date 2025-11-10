@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Todo_</string>
+    <string name="add_button_text">Ajouter</string>
+    <string name="hint_add_task">Ajouter une tache</string>
+    <string name="hello_world">""</string>
+</resources>
